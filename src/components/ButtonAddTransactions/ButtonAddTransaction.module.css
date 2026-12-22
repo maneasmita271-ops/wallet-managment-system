@@ -1,0 +1,19 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background-color: #6750c4;
+  cursor: pointer;
+  box-shadow: 0 7px 16px rgba(103, 80, 196, 0.2);
+  transition: background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.button:hover,
+.button:focus {
+  background-color: #5943b1;
+  box-shadow: 0 9px 20px rgba(103, 80, 196, 0.28);
+}

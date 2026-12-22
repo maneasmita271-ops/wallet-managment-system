@@ -1,0 +1,9 @@
+.pageContainer {
+  width: 100%;
+  max-width: 1320px;
+  min-height: 100%;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+@media (min-width: 768px) { .pageContainer { padding: 0 32px; } }
+@media (min-width: 1280px) { .pageContainer { padding: 0 40px; } }

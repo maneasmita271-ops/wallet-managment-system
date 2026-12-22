@@ -1,0 +1,105 @@
+.wrapper {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  width: 100%;
+  background: #f7f5fb;
+}
+
+.introWrapper {
+  display: none;
+}
+
+.formWrapper {
+  display: flex;
+  flex: 1;
+  align-items: stretch;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.img {
+  display: none;
+}
+
+.text {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .wrapper {
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 32px 24px;
+  }
+
+  .introWrapper {
+    display: flex;
+    width: min(500px, 100%);
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+  }
+
+  .img {
+    display: block;
+    width: 130px;
+    height: 125px;
+    background: url('../../assets/images/login/login-tablet.png') center / contain no-repeat;
+  }
+
+  .text {
+    display: block;
+    margin: 0;
+    color: #39334e;
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  .formWrapper {
+    flex: initial;
+    width: 100%;
+    min-height: auto;
+  }
+}
+
+@media (min-width: 1280px) {
+  .wrapper {
+    flex-direction: row;
+    gap: 0;
+    padding: 0;
+  }
+
+  .introWrapper {
+    flex: 0 0 43%;
+    flex-direction: column;
+    gap: 24px;
+    width: 43%;
+    min-height: 100vh;
+    background: linear-gradient(145deg, #f1eefb, #e8e3f7);
+  }
+
+  .img {
+    width: 300px;
+    height: 290px;
+    background-image: url('../../assets/images/login/login-desktop.png');
+  }
+
+  .text {
+    font-size: 28px;
+  }
+
+  .formWrapper {
+    flex: 1;
+    min-height: 100vh;
+    background: #faf9fc;
+  }
+}
+
+@media (max-width: 767px) {
+  .formWrapper {
+    align-items: stretch;
+  }
+}

@@ -1,0 +1,44 @@
+@import './stylesheet/vars.css';
+
+:root {
+  font-family: var(--font-primary), Arial, sans-serif;
+  line-height: 1.5;
+  font-size: 16px;
+  color: #25233a;
+  background: #f7f5fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #f7f5fb;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(103, 80, 196, 0.3);
+  outline-offset: 3px;
+}

@@ -1,0 +1,49 @@
+.balanceContainer {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 22px 22px 20px;
+  min-height: 142px;
+  border-radius: 20px;
+  color: #fff;
+  background: linear-gradient(135deg, #5142a6 0%, #6750c4 100%);
+  box-shadow: 0 12px 28px rgba(91, 75, 163, 0.14);
+}
+
+.balanceText {
+  margin: 0 0 8px;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.1px;
+}
+
+.balanceBox {
+  display: flex;
+  align-items: baseline;
+  margin: 0;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.balanceSum {
+  padding-left: 5px;
+  color: #fff;
+  font-family: var(--font-primary-bold);
+  font-size: clamp(25px, 3vw, 32px);
+  letter-spacing: .2px;
+  overflow-wrap: anywhere;
+}
+
+.balanceNote {
+  margin: 4px 0 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 11px;
+}
+
+@media (max-width: 767px) {
+  .balanceContainer {
+    min-height: 124px;
+    padding: 18px 20px;
+  }
+}

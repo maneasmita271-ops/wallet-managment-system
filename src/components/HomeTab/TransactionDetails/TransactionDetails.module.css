@@ -1,0 +1,170 @@
+.transactionDetailsList {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border-left: 3px solid transparent;
+  border-radius: 0;
+  background: #fff;
+}
+
+.incomeBorder {
+  border-left-color: #2fb995;
+}
+
+.expanseBorder {
+  border-left-color: #ef7c9a;
+}
+
+.transactionDetailsItem {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0;
+  padding: 11px 12px;
+}
+
+.transactionDetailsItem:not(:first-child) {
+  border-top: 1px solid #f1eef5;
+}
+
+.transactionDetailsItem:last-child {
+  justify-content: flex-end;
+  padding-top: 6px;
+}
+
+.itemType {
+  flex: 0 0 auto;
+  margin: 0;
+  color: #888496;
+  font-size: 11px;
+}
+
+.itemValue {
+  min-width: 0;
+  margin: 0;
+  color: #38354a;
+  font-size: 12px;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.typeWrapper {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.typeString {
+  margin: 0;
+  color: #38354a;
+  font-size: 12px;
+}
+
+.typeOperator {
+  display: none;
+}
+
+.incomeText,
+.expanseText {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.incomeText {
+  color: #168a6a;
+}
+
+.expanseText {
+  color: #cc5271;
+}
+
+.comment {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+  .transactionDetailsList {
+    display: grid;
+    grid-template-columns: 14% 11% 19% minmax(0, 1fr) 17% 14%;
+    align-items: center;
+    padding: 4px 8px;
+    border-left: 0;
+    transition: background-color 150ms ease;
+  }
+
+  .transactionDetailsList:hover {
+    background: #fbfaff;
+  }
+
+  .transactionDetailsItem {
+    justify-content: flex-start;
+    gap: 0;
+    padding: 8px 7px;
+    border: 0;
+  }
+
+  .transactionDetailsItem:not(:first-child) {
+    border-top: 0;
+  }
+
+  .transactionDetailsItem:nth-child(2) {
+    justify-content: center;
+  }
+
+  .transactionDetailsItem:nth-child(5) {
+    justify-content: flex-end;
+  }
+
+  .transactionDetailsItem:last-child {
+    justify-content: center;
+    gap: 6px;
+    padding: 7px 0;
+  }
+
+  .itemType {
+    display: none;
+  }
+
+  .itemValue,
+  .typeString {
+    width: 100%;
+    font-size: 11px;
+    text-align: left;
+  }
+
+  .typeWrapper {
+    justify-content: center;
+  }
+
+  .typeOperator {
+    display: none;
+  }
+
+  .incomeText,
+  .expanseText {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 360px) {
+  .transactionDetailsItem {
+    gap: 8px;
+    padding-right: 9px;
+    padding-left: 9px;
+  }
+
+  .itemValue,
+  .typeString {
+    font-size: 11px;
+  }
+}

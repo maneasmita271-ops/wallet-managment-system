@@ -1,0 +1,43 @@
+.editBtn {
+  display: inline-flex;
+  min-width: 32px;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 8px;
+  background: #f2effb;
+  color: #604db5;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.editBtn:hover,
+.editBtn:focus-visible {
+  background: #e8e2f8;
+  color: #4f3a9d;
+}
+
+.svg {
+  color: currentColor;
+}
+
+.text {
+  display: flex;
+  margin: 0;
+  padding-left: 5px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .editBtn {
+    width: 32px;
+    height: 30px;
+    padding: 5px;
+  }
+
+  .text {
+    display: none;
+  }
+}

@@ -1,0 +1,63 @@
+.form {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 0;
+  background: #fff;
+}
+
+.logo_wrapper {
+  margin-bottom: 10px;
+}
+
+.container_field {
+  width: min(315px, 100%);
+}
+
+.container_input {
+  position: relative;
+  width: 100%;
+}
+
+.button_container {
+  display: flex;
+  width: min(315px, 100%);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  margin: 10px 0 0;
+  padding: 0;
+}
+
+.button {
+  display: inline-block;
+  width: min(280px, 100%);
+  height: 50px;
+  border-radius: 14px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+@media (min-width: 768px) {
+  .form {
+    width: min(480px, 100%);
+    min-height: auto;
+    padding: 42px 32px;
+    border: 1px solid #eeebf4;
+    border-radius: 20px;
+    box-shadow: 0 16px 46px rgba(55, 39, 94, 0.08);
+  }
+
+  .button_container {
+    width: 100%;
+    gap: 12px;
+  }
+}

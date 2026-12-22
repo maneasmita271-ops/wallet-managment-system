@@ -1,0 +1,16 @@
+.deleteButton {
+  border: 0;
+  border-radius: 8px;
+  padding: 6px 8px;
+  background: #fff1f4;
+  color: #ba4562;
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 600;
+  transition: background-color 160ms ease;
+}
+
+.deleteButton:hover,
+.deleteButton:focus-visible {
+  background: #ffe2e9;
+}
